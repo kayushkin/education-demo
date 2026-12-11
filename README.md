@@ -1,6 +1,6 @@
 # Breakout — live group monitoring for teachers
 
-Not published: it has no login, so it runs on a loopback address only (taken off the public site on 2026-11-17).
+**Archived on 2026-12-11.** The demo is retired: it is no longer run anywhere and is not maintained.
 
 A teacher splits 30 students into 10 breakout teams and can be in one room at a time.
 For the other nine she is guessing. This watches all ten and tells her where to walk.
